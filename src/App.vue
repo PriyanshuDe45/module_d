@@ -4,7 +4,7 @@ import router from './router'
 </script>
 
 <template>
-  <header>Lyon Mobile Application</header>
+  
   <main>
     <router-view></router-view>
   </main>
@@ -18,6 +18,7 @@ import router from './router'
 </template>
 
 <style scoped>
+
 header{
   position: fixed;
   top: 0;
@@ -32,5 +33,10 @@ footer{
   display: flex;
   justify-content: space-around;
   align-items: center;
+}
+
+main{
+  padding-top:50px;
+  padding-bottom:50px;
 }
 </style>
